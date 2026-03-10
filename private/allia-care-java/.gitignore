@@ -1,0 +1,32 @@
+.gradle/
+build/
+**/build/
+out/
+.idea/
+*.iml
+.vscode/
+.env
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+
+# Local environment overrides (keep .env.example committed)
+.env.local
+.env.*.local
+
+# Test/coverage artifacts
+coverage/
+*.lcov
+.jacoco/
+
+# Docker and compose local overrides
+docker-compose.override.yml

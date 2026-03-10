@@ -1,0 +1,13 @@
+spring:
+  cache:
+    type: simple
+  flyway:
+    enabled: true
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+RBAC_DOCTOR_PASSWORD: doctor-test-pass
+RBAC_NURSE_PASSWORD: nurse-test-pass
+RBAC_PHARMACIST_PASSWORD: pharmacist-test-pass
+RBAC_ADMIN_PASSWORD: admin-test-pass

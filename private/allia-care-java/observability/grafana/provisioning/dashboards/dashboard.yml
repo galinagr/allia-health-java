@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: "Allia Care Dashboards"
+    orgId: 1
+    folder: "Allia Care"
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards
